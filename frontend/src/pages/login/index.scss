@@ -1,0 +1,27 @@
+.admin-form{
+    button{
+        color: rgb(8, 8, 8) !important;
+    }
+}
+.admin-form a {
+    border-radius: 12px;
+    border: none;
+    background-color: #e2e2eb;
+    color: rgb(10, 10, 10) !important;
+    padding-left: 10px;
+    font-size: 15px;
+    cursor: pointer !important;
+}
+
+.admin-form a:hover {
+    color: #060e7c;
+    text-decoration: underline;
+}
+
+.admin-form .text-label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 17px;
+    color: #fff7f7;
+}
